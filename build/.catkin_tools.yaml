@@ -1,0 +1,6 @@
+devel_space: /Users/marcoreis/sparton_ahrs8/devel
+install: false
+install_space: /Users/marcoreis/sparton_ahrs8/install
+profile: default
+source_space: /Users/marcoreis/sparton_ahrs8/src
+workspace: /Users/marcoreis/sparton_ahrs8

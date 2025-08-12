@@ -1,0 +1,1 @@
+/Users/marcoreis/sparton_ahrs8/devel/.private/catkin_tools_prebuild/env.sh
